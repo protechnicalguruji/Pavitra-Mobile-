@@ -1,0 +1,6 @@
+{
+  "name": "Pavitra Mobile",
+  "description": "Premium smartphone showroom in Gwalior providing dynamic smartphone inventories, certified pre-owned devices, expert repairs, and quick phone exchanges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,282 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+import { Smartphone, Accessory, RepairService, Testimonial, StoreLocation } from './types';
+
+export const SMARTPHONES: Smartphone[] = [
+  {
+    id: 'iphone-15-pro-max',
+    brand: 'Apple',
+    model: 'iPhone 15 Pro Max',
+    series: 'flagship',
+    specs: {
+      processor: 'A17 Pro Chip (3nm)',
+      screen: '6.7" Super Retina XDR OLED 120Hz',
+      camera: '48MP Main + 12MP UltraWide + 12MP 5x Telephoto',
+      battery: '4441 mAh (Up to 29 hours playback)',
+      storage: ['256GB', '512GB', '1TB'],
+      colors: [
+        { name: 'Natural Titanium', hex: '#8a8885' },
+        { name: 'Blue Titanium', hex: '#2f4452' },
+        { name: 'Black Titanium', hex: '#232426' },
+      ],
+    },
+    highlight: 'Grade-A Certified and Zero-Scratches available. Exceptional camera system with professional-level raw capture and lightweight titanium structure.',
+    badge: 'Popular',
+    imagePlaceholderColor: 'from-gray-700 to-slate-900',
+    tags: ['Best Camera', 'Titanium', 'iOS'],
+  },
+  {
+    id: 'galaxy-s24-ultra',
+    brand: 'Samsung',
+    model: 'Galaxy S24 Ultra',
+    series: 'flagship',
+    specs: {
+      processor: 'Snapdragon 8 Gen 3 for Galaxy',
+      screen: '6.8" Dynamic AMOLED Forged 120Hz',
+      camera: '200MP Main + 50MP + 12MP + 10MP Quad Camera',
+      battery: '5000 mAh (45W Fast Charging)',
+      storage: ['256GB', '512GB'],
+      colors: [
+        { name: 'Titanium Gray', hex: '#7a7a7a' },
+        { name: 'Titanium Black', hex: '#1c1c1c' },
+        { name: 'Titanium Violet', hex: '#3b324c' },
+      ],
+    },
+    highlight: 'Features direct Galaxy AI translation tools, embedded S-Pen, and a flat anti-reflective screen with unprecedented clarity.',
+    badge: 'Trending',
+    imagePlaceholderColor: 'from-slate-800 to-zinc-900',
+    tags: ['Galaxy AI', 'S-Pen', '200MP Camera'],
+  },
+  {
+    id: 'nothing-phone-2',
+    brand: 'Nothing',
+    model: 'Phone (2)',
+    series: 'premium',
+    specs: {
+      processor: 'Snapdragon 8+ Gen 1',
+      screen: '6.7" Flexible LTPO OLED 120Hz',
+      camera: '50MP Dual Rear + 32MP Front Camera',
+      battery: '4700 mAh (45W Wired, 15W Qi Wireless)',
+      storage: ['128GB', '256GB'],
+      colors: [
+        { name: 'Dark Gray', hex: '#333333' },
+        { name: 'White', hex: '#eaeaea' },
+      ],
+    },
+    highlight: 'Striking transparent back with customizable LED Glyph Interface 2.0. Perfect marriage of design aesthetic, clean OS, and solid mid-tier pricing.',
+    badge: 'Unique Design',
+    imagePlaceholderColor: 'from-neutral-800 to-zinc-950',
+    tags: ['Glyph Interface', 'Transparent', 'Clean OS'],
+  },
+  {
+    id: 'oneplus-12',
+    brand: 'OnePlus',
+    model: 'OnePlus 12',
+    series: 'premium',
+    specs: {
+      processor: 'Snapdragon 8 Gen 3',
+      screen: '6.82" 2K Oriental LTPO Display',
+      camera: '50MP Sony LYT-808 + 64MP Telephoto + 48MP UW',
+      battery: '5400 mAh (100W SuperVOOC Charging)',
+      storage: ['256GB', '512GB'],
+      colors: [
+        { name: 'Flowy Emerald', hex: '#2d4c43' },
+        { name: 'Silky Black', hex: '#1a1a1a' },
+      ],
+    },
+    highlight: 'Charging speeds that go from 1% to 100% in 26 minutes flat. Features Hasselblad’s 4th Generation Mobile Camera calibration.',
+    badge: 'Super Fast Charge',
+    imagePlaceholderColor: 'from-[#1e322b] to-zinc-900',
+    tags: ['100W Charging', 'Hasselblad', '2K Screen'],
+  },
+  {
+    id: 'pixel-8-pro',
+    brand: 'Google',
+    model: 'Pixel 8 Pro',
+    series: 'flagship',
+    specs: {
+      processor: 'Google Tensor G3 (Titan M2)',
+      screen: '6.7" Super Actua Display 120Hz',
+      camera: '50MP Main + 48MP Zoom + 48MP Wide',
+      battery: '5050 mAh (Long Lasting Battery Life)',
+      storage: ['128GB', '256GB'],
+      colors: [
+        { name: 'Bay Blue', hex: '#89b6f4' },
+        { name: 'Obsidian', hex: '#222222' },
+        { name: 'Porcelain', hex: '#eee8dd' },
+      ],
+    },
+    highlight: 'Advanced Gemini AI integrations directly inside the camera application. Incredible low-light video stabilization and magic eraser features.',
+    badge: 'Best AI Focus',
+    imagePlaceholderColor: 'from-[#172554] to-zinc-900',
+    tags: ['Pixel Camera', 'Google Tensor', 'Clean Android'],
+  },
+  {
+    id: 'moto-edge-50-ultra',
+    brand: 'Motorola',
+    model: 'Edge 50 Ultra',
+    series: 'premium',
+    specs: {
+      processor: 'Snapdragon 8s Gen 3',
+      screen: '6.7" P-OLED Super Curved 144Hz',
+      camera: '50MP Main + 64MP 3x OIS Zoom + 50MP UW',
+      battery: '4500 mAh (125W TurboPower)',
+      storage: ['512GB'],
+      colors: [
+        { name: 'Nordic Wood', hex: '#bfb5a3' },
+        { name: 'Forest Grey', hex: '#2a3536' },
+      ],
+    },
+    highlight: 'Beautiful authentic wood and vegan leather backs. Highly tactile 144Hz refresh rate with incredibly responsive curved edge features.',
+    badge: 'Elegant Curved',
+    imagePlaceholderColor: 'from-[#2e373c] to-zinc-900',
+    tags: ['144Hz P-OLED', '125W Turbo', 'Wood Finish'],
+  },
+];
+
+export const ACCESSORIES: Accessory[] = [
+  {
+    id: 'airpods-pro-2',
+    name: 'AirPods Pro (2nd Gen) with MagSafe',
+    brand: 'Apple',
+    category: 'audio',
+    compatibility: 'Optimized for iOS (Compatible with Android)',
+    highlight: 'Active Noise Cancellation, Adaptive Audio mode, and high-fidelity personalized acoustics.',
+    rating: 4.9,
+    imagePlaceholderColor: 'from-slate-100 to-slate-200',
+  },
+  {
+    id: 'galaxy-watch-ultra',
+    name: 'Galaxy Watch Ultra (47mm)',
+    brand: 'Samsung',
+    category: 'wearable',
+    compatibility: 'Optimized for Galaxy & WearOS',
+    highlight: 'Titanium-hardened space casing, dual-frequency GPS tracking, and extreme 100hr battery mode.',
+    rating: 4.8,
+    imagePlaceholderColor: 'from-amber-600 to-zinc-900',
+  },
+  {
+    id: 'nothing-ear-a',
+    name: 'Nothing Ear (a) Transparent Audio',
+    brand: 'Nothing',
+    category: 'audio',
+    compatibility: 'iOS & Android via Nothing X app',
+    highlight: 'Hi-Res certified signature sound, powerful 45dB noise cancellation, and iconic transparent case.',
+    rating: 4.7,
+    imagePlaceholderColor: 'from-neutral-100 to-neutral-200',
+  },
+  {
+    id: 'anker-magnetic-battery',
+    name: 'Anker MagGo Qi2 Ultra Slim Power Bank',
+    brand: 'Anker',
+    category: 'power',
+    compatibility: 'MagSafe Devices / Qi2 Compatible',
+    highlight: 'Super fast 15W wireless power delivery with convenient foldable metallic stand.',
+    rating: 4.6,
+    imagePlaceholderColor: 'from-cyan-900 to-emerald-950',
+  },
+];
+
+export const REPAIRS: RepairService[] = [
+  {
+    id: 'screen-restoration',
+    title: 'Screen & Glass Restoration',
+    description: 'We replace cracked glass layers by deploying dust-free autoclave chambers, preserving your native OLED color saturation and haptic feedback grids.',
+    duration: '45 - 90 Minutes',
+    priceEstimate: 'Starts at ₹1,499',
+    iconName: 'SmartphoneIcon',
+  },
+  {
+    id: 'battery-replacement',
+    title: 'OEM Graded Battery Swap',
+    description: 'Swap degraded cores with premium charge-cycle certified battery packs. Restores your device to full peak processing speed capability.',
+    duration: '30 Minutes Max',
+    priceEstimate: 'Starts at ₹999',
+    iconName: 'BatteryChargingIcon',
+  },
+  {
+    id: 'motherboard-repair',
+    title: 'Component Level Motherboard Repair',
+    description: 'Advanced microsoldering for complex issues like charging loops, touch integrated circuit failure, moisture corrosion, or networking node blocks.',
+    duration: 'Same-day to 24 Hours',
+    priceEstimate: 'Starts at ₹1,999',
+    iconName: 'CpuIcon',
+  },
+  {
+    id: 'charging-port-rec',
+    title: 'Precision Port Replacement',
+    description: 'Clean resolution of unstable USB-C or Lightning connectors to guarantee continuous fast-charge compatibility and wired data syncing.',
+    duration: '40 Minutes Max',
+    priceEstimate: 'Starts at ₹599',
+    iconName: 'ZapIcon',
+  },
+];
+
+export const TESTIMONIALS: Testimonial[] = [
+  {
+    id: 'review-1',
+    name: 'Anuj Bhadoria',
+    role: 'Gwalior Content Creator',
+    comment: 'I exchanged my iPhone 13 for an iPhone 15 Pro Max at Pavitra Mobile. The process took only 15 minutes! They gave me the absolute best exchange value in lashkar, and their service is unbelievably professional.',
+    rating: 5,
+    date: '10 days ago',
+    verified: true,
+  },
+  {
+    id: 'review-2',
+    name: 'Sneha Shrivastava',
+    role: 'IT Consultant',
+    comment: 'My Pixel screen crashed. The regular service centres in Gwalior were asking for a 7-day wait. Pavitra Mobiles technicians diagnosed and replaced the authentic OLED panel in just an hour. Excellent work!',
+    rating: 5,
+    date: '3 weeks ago',
+    verified: true,
+  },
+  {
+    id: 'review-3',
+    name: 'Rajat Sharma',
+    role: 'Business Owner',
+    comment: 'Highly trustable. Their certified pre-owned devices look absolutely brand new. They offer full testing warrantee on pre-owned flagships. Very clean showroom experience.',
+    rating: 5,
+    date: '1 month ago',
+    verified: true,
+  },
+];
+
+export const BRANDS: string[] = [
+  'Apple',
+  'Samsung',
+  'OnePlus',
+  'Nothing',
+  'Google Pixel',
+  'Xiaomi',
+  'Realme',
+  'Oppo',
+  'Vivo',
+  'Motorola',
+];
+
+export const STORES: StoreLocation[] = [
+  {
+    id: 'lashkar-branch',
+    name: 'Pavitra Mobile Main Branch (Lashkar)',
+    address: 'Shop No. 15, First Floor, Jhaveri Market, Topi Bazar, Lashkar, Gwalior, Madhya Pradesh – 474009',
+    landmark: 'First Floor, Jhaveri Market, Topi Bazar, Lashkar',
+    phone: '+91 94251 12345',
+    whatsApp: '+919425112345',
+    mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3581.5654!2d78.167232!3d26.2081235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3976c6fa95555555%3A0x6b4ef8d16d1ba1fa!2sTopi%20Bazar%2C%20Lashkar%2C%20Gwalior%2C%20Madhya%20Pradesh%20474009!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
+    timings: 'Monday – Sunday, 11:15 AM onwards',
+  },
+  {
+    id: 'lohiya-bazaar-branch',
+    name: 'Pavitra Mobile Second Branch',
+    address: 'Shop No. 2, MK Square, Gubbara Phatak, Jinsi Nala Number 4, Lohiya Bazaar, Gwalior – 474001',
+    landmark: 'MK Square, Gubbara Phatak, Lohiya Bazaar',
+    phone: '+91 75140 54321',
+    whatsApp: '+917514054321',
+    mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3581.3323!2d78.158123!3d26.216822!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3976c6eb0d111111%3A0x1c11a1111111111c!2sGubbara%20Phatak%2C%20Lohiya%20Bazaar%2C%20Gwalior!5e0!3m2!1sen!2sin!4v1700000000001!5m2!1sen!2sin',
+    timings: 'Monday – Sunday, 10:00 AM – 9:00 PM (Closed on Tuesday)',
+  },
+];
