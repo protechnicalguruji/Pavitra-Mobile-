@@ -5,6 +5,7 @@
 
 import { Smartphone, Phone, Mail, MapPin, Clock, ArrowUp, Instagram, Facebook, Globe, Sparkles } from 'lucide-react';
 import { STORES } from '../data';
+import PavitraLogo from './PavitraLogo';
 
 export default function Footer() {
   const handleScrollToTop = () => {
@@ -41,21 +42,13 @@ export default function Footer() {
         {/* UPPER ROW: Multi-Column Sitemap Grid */}
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-900">
           
-          {/* Col 1: Brand & Logo */}
+            {/* Col 1: Brand & Logo */}
           <div className="col-span-2 lg:col-span-4 space-y-5">
             <button 
               onClick={handleScrollToTop}
-              className="flex items-center gap-2 text-left focus:outline-none cursor-pointer"
+              className="group flex items-center text-left focus:outline-none cursor-pointer transition-transform duration-300 hover:scale-[1.02]"
             >
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-white shadow-lg shadow-blue-600/10">
-                <Smartphone className="h-5.5 w-5.5" />
-              </div>
-              <div>
-                <span className="font-display text-lg font-black tracking-tight text-white block">
-                  PAVITRA <span className="text-blue-500">MOBILE</span>
-                </span>
-                <span className="text-[9px] font-mono font-bold text-slate-500 tracking-widest block uppercase -mt-0.5">GWALIOR OUTLETS</span>
-              </div>
+              <PavitraLogo variant="dark" showSlogan={true} sloganText="GWALIOR OUTLETS" className="h-11 w-auto" />
             </button>
 
             <p className="text-slate-400 text-xs sm:text-sm leading-relaxed max-w-sm font-semibold">

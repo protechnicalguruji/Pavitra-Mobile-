@@ -6,6 +6,7 @@
 import { useState, useEffect } from 'react';
 import { Smartphone, Menu, X, Phone, MessageCircle, ArrowUpRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import PavitraLogo from './PavitraLogo';
 
 interface HeaderProps {
   onOpenTicket: (tab?: 'exchange' | 'repair' | 'inquiry') => void;
@@ -80,18 +81,9 @@ export default function Header({ onOpenTicket }: HeaderProps) {
             {/* Logo */}
             <button 
               onClick={() => handleNavClick('home')} 
-              className="group flex items-center gap-2.5 text-left focus:outline-none"
+              className="group flex-shrink-0 flex items-center focus:outline-none transition-transform duration-300 hover:scale-[1.02]"
             >
-              <div className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-slate-900 text-white shadow-md transition-transform duration-300 group-hover:scale-105">
-                <Smartphone className="h-5 w-5" />
-                <span className="absolute -top-1 -right-1 h-3 w-3 rounded-full bg-blue-500 border-2 border-slate-900 animate-pulse" />
-              </div>
-              <div>
-                <span className="font-display text-lg font-extrabold tracking-tight text-slate-900 block">
-                  PAVITRA <span className="text-blue-600">MOBILE</span>
-                </span>
-                <span className="text-[10px] font-mono text-slate-500 tracking-wider block -mt-1 leading-none font-bold">GWALIOR’S PREMIER</span>
-              </div>
+              <PavitraLogo variant="light" showSlogan={true} className="h-10 w-auto" />
             </button>
 
             {/* Desktop Navigation */}
