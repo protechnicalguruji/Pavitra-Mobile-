@@ -4,6 +4,7 @@
  */
 
 import { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import TrustBar from './components/TrustBar';
@@ -128,6 +129,9 @@ export default function App() {
         onClose={closeTicket} 
         initialTab={ticketTab} 
       />
+
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
